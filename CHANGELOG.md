@@ -6,7 +6,7 @@ All notable changes to this repository. Versions follow semantic versioning. Pri
 
 ## [1.3.1] - 2026-11-26
 
-Final release: the archived edition. On Michael Paik's ruling of 26 November 2026, recorded in [DISPOSITION.md](https://github.com/rolldabones/rolldabones/blob/main/DISPOSITION.md): the repository is archived in place as a dated edition and receives no corrections after this release. Prepared with Claude; reviewed and approved by Michael Paik.
+Final release: the archived edition. On Michael Paik's ruling of 26 November 2026, recorded in [DISPOSITION.md](https://github.com/rolldabones/rolldabones/blob/main/DISPOSITION.md): the repository is archived in place as a dated edition and receives no corrections after this release.
 
 - **README:** the archive banner under the title, with the edition date, the version to cite and where the maintained work is. The acceptance line reads "Last test" and names the run, the date and both models; the status is unchanged, **Not accepted**, and known defect D3 stays as recorded. The line says where the results table, the run manifests and the transcripts are and that they are frozen at this tag. Change control and Status say the repository is archived.
 - **`CONTRIBUTING.md`:** a note that the repository takes no contributions.
@@ -15,7 +15,7 @@ Final release: the archived edition. On Michael Paik's ruling of 26 November 202
 
 ## [1.3.0] - 2026-11-16
 
-Minor release: the instruction block, the worked example and the suite. The remediation session of 16 November 2026 (KST) for the improvement rotation's RedCap-01 slot (cycle 3, row 2), on Michael Paik's rulings R1 to R6 of that day and the rulings A, B, D, K, L and M made on the runs. Prepared with Claude; reviewed and approved by Michael Paik.
+Minor release: the instruction block, the worked example and the suite. The remediation session of 16 November 2026 (KST) for the improvement rotation's RedCap-01 slot (cycle 3, row 2), on Michael Paik's rulings R1 to R6 of that day and the rulings A, B, D, K, L and M made on the runs.
 
 - **Block v1.3.0** (`instructions.md`; 4,807 to 7,866 characters, SHA-256 `d2ca8ba001ec6a6ce4488eed528266fb008ca08a1ac3fe789778e6633e3fadd0`). Assessment scale: the five ratings defined in the block, as the README defined them; each rating cites the supplied facts it rests on; the Overall Assessment is derived by a three-step rule, shown in the Executive Summary (train E, completion). Default report: exactly the nine numbered sections in order, registers inside them (closes D2). Constraints: every owner, date, year, number, threshold, trigger, forum, decision and event comes from the input or is labeled; silence is Unknown and partial support Insufficient evidence; an absence is reported only where the input states it; gap entries begin "The input states" or "The input does not show"; status and characterization only where stated or following necessarily, otherwise labeled as inference; the input's qualifiers and verbs kept; no description of practice from what the input leaves out. Named evidence states were declined (ruling R2).
 - **Drafts and runs, in order.** Draft `b0385357` (6,867 characters) ran as R1 (9 of 13); the gap and status sentences were added, `28f5383d`, R2 (10 of 13); the gap-entry prefix and the qualifier sentence, `f8fcca60`, R3 (12 of 13); the verbs clause and the practice-from-omission sentence, `d2ca8ba0`, R4 (10 of 13), published. Each change answered a failure read in the run before it.
@@ -26,7 +26,7 @@ Minor release: the instruction block, the worked example and the suite. The reme
 
 ## [1.2.9] - 2026-11-16
 
-Patch release. The improvement rotation's RedCap-01 slot of 16 November 2026 (KST), cycle 3 row 2: the documentation findings of the account review of 10 November 2026, tested against v1.2.8 and approved by Michael Paik that day (ruling R1). No change to `instructions.md` or its fenced block (SHA-256 `5225497c...e84ecd`, 4,807 characters, rechecked this day); the block's work, with the worked example and a test suite with literal inputs, is v1.3.0. Acceptance unchanged: not accepted. Prepared with Claude, approved by Michael Paik.
+Patch release. The improvement rotation's RedCap-01 slot of 16 November 2026 (KST), cycle 3 row 2: the documentation findings of the account review of 10 November 2026, tested against v1.2.8 and approved by Michael Paik that day (ruling R1). No change to `instructions.md` or its fenced block (SHA-256 `5225497c...e84ecd`, 4,807 characters, rechecked this day); the block's work, with the worked example and a test suite with literal inputs, is v1.3.0. Acceptance unchanged: not accepted.
 
 - **Naming.** The account is "the rolldabones governance ecosystem"; GRCnext™ is its framework. README masthead, What this is, Design commitments, Reference and attribution and Status; `BUILD.md` header, section heading and development step; `PRINCIPLES.md`; `CONTRIBUTING.md`; the template footer. The block's two uses change in v1.3.0. The GitHub description changes with this release.
 - **Currency.** README: *From Guidance to Action* re-verified on coso.org on 16 November 2026 (the publication page and the ERM guidance page) and stated as the newest document on that page, in place of "COSO's current supplemental ERM guidance"; the press release, which names the three authors of Crowe LLP, read the same day.
@@ -40,7 +40,7 @@ Patch release. The improvement rotation's RedCap-01 slot of 16 November 2026 (KS
 
 ## [1.2.8] - 2026-11-09
 
-Patch release. Train D of the improvement rotation (review of 24 October 2026). Prepared with Claude, approved by Michael Paik.
+Patch release. Train D of the improvement rotation (review of 24 October 2026).
 
 - README, License: one line points to `rolldabones/LICENSING.md` (v1.0.0, new), which states once what the account's two licenses permit, that a Client's use in its own operations may fall outside NonCommercial, how to ask and why the two licenses do not mix.
 - README, `tests.md` and `CITATION.cff` to v1.2.8; no other file changed.
@@ -49,20 +49,20 @@ Patch release. Train D of the improvement rotation (review of 24 October 2026). 
 
 - README Repository structure: the code-block tree becomes a table linking every file, the instruments first and `evidence/` last; `CITATION.cff` gains its row.
 - README Status block: the Date read 20 October 2026 through releases 1.2.5 and 1.2.6, though the block states it moves with the masthead; it now reads the release date. The two history clauses ("`PRINCIPLES.md` was added at 1.1.7", "This block replaces `VERSION.md`, deleted at 1.1.7") and the version token in the Versioning line leave it; the history stays in this file.
-- Train C of the improvement rotation (review of 24 October 2026). No change to the block or any test record; acceptance unchanged. README, `tests.md` and `CITATION.cff` to v1.2.7. Prepared with Claude, approved by Michael Paik.
+- Train C of the improvement rotation (review of 24 October 2026). No change to the block or any test record; acceptance unchanged. README, `tests.md` and `CITATION.cff` to v1.2.7.
 
 ## [1.2.6] - 2026-11-02
 
 - README Related repositories: the GRCnext™ primitives point to GRCnext-Copilot, where they run as an engine, not to `grc`. Found by the whole-account review of 24 October 2026 (reader report 05); train B. No change to the block or any test record; acceptance unchanged.
-- README, `tests.md` and `CITATION.cff` to v1.2.6. Prepared with Claude, approved by Michael Paik.
+- README, `tests.md` and `CITATION.cff` to v1.2.6.
 
 ## [1.2.5] - 2026-10-26
 
-Patch release. Acceptance restated as a tolerance: the tests file is now read under the account rule, [ACCEPTANCE.md](https://github.com/rolldabones/rolldabones/blob/main/ACCEPTANCE.md), names its critical cases and records the instrument's status under that rule (not accepted: critical case T4 failed); the README carries the same status below its masthead. No rule in the instrument changed and no run was made; the edits are to the test record and the front door. Train A of the whole-account review of 24 October 2026 (KST); prepared with Claude, approved by Michael Paik.
+Patch release. Acceptance restated as a tolerance: the tests file is now read under the account rule, [ACCEPTANCE.md](https://github.com/rolldabones/rolldabones/blob/main/ACCEPTANCE.md), names its critical cases and records the instrument's status under that rule (not accepted: critical case T4 failed); the README carries the same status below its masthead. No rule in the instrument changed and no run was made; the edits are to the test record and the front door. Train A of the whole-account review of 24 October 2026 (KST).
 
 ## [1.2.4] - 2026-10-20
 
-Patch. Independent review of 20 October 2026; changes made with Claude, approved by Michael Paik. No change to the fenced block in `instructions.md`: its SHA-256 `5225497c...e84ecd` stands and the block stays at v1.2.0.
+Patch. Independent review of 20 October 2026. No change to the fenced block in `instructions.md`: its SHA-256 `5225497c...e84ecd` stands and the block stays at v1.2.0.
 
 - **Test record.** `tests.md`: the T10 FAIL is reclassified from case defect to instrument defect, registered as known defect D2 (the nine-part default report is not followed reliably; turn 1 outputs of T1, T2, T6 and T8 already break the order). The recorded concurrence of 19 October 2026 is kept, with a dated note. The T12 pass condition names the block's nine-part default report only, and D1 is conformed. The T1 reason now matches its transcript. The run is stated as not reproducible from the repository alone, since the runner is not shipped. Version line to 1.2.4. Acceptance unchanged: not accepted, T4 and T10 open (RC1-01, RC1-06, RC1-11).
 - **README.** A "Not accepted" caution opens Run it in three steps (RC1-04). The Change control sentence records the 19 October 2026 review (RC1-02). The Status block date moves with the masthead (RC1-03). Capabilities 7 and 8 are renumbered to match the block and tests, with the block's short names stated (RC1-05). The six-item default report list is replaced by the block's nine-part order (RC1-07). The no-evidence term is the block's own (RC1-14). The COSO paper's authors are named as of Crowe LLP, from the COSO press release of 4 May 2026 (RC1-15). The block's "measurably" is qualified against "It is not a measurement" (RC1-13). KST and COSO are spelled out (RC1-17).
